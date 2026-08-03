@@ -1,0 +1,6 @@
+{
+  "name": "To-Do List",
+  "description": "A clean and modern To-Do List application to manage and organize daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
